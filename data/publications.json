@@ -1,5 +1,24 @@
 [
   {
+    "slug": "he2027-mva-ultimate3d",
+    "title": "Ultimate3D: Teaching Multimodal LLMs 3D Camera-Object Relations by Large-Scale Visual Instruction Data",
+    "authors": "He, L., Song, Y., Xu, R., Tezcan, B. S., Zeng, X., Chen, A. Y. C., Xia, L., Verma, S., Dayal, S., Sun, M., Kuo, C., & Aliaga, D.",
+    "venue": "Machine Vision and Applications",
+    "venueDetails": "To appear",
+    "year": 2027,
+    "abstract": "Multimodal Large Language Models (MLLMs) struggle with accurately capturing camera-object relations, especially for object orientation, camera viewpoint, and camera shots. This stems from the fact that existing MLLMs are trained on images with limited diverse camera-object relations and corresponding textual descriptions. To address this, we propose a synthetic generation pipeline to create large-scale 3D visual instruction datasets. Our framework takes 3D assets as input and uses rendering and diffusion-based image generation models to create photorealistic images preserving precise camera-object relations. Additionally, large language models (LLMs) are used to generate text prompts for guiding visual instruction tuning and controlling image generation. We create Ultimate3D, a large-scale 3D-grounded 2D visual instruction dataset. Ultimate3D consists of 240K VQAs with precise camera-object annotations, and corresponding benchmark. MLLMs fine-tuned on our proposed dataset outperform commercial models by a large margin, achieving an average accuracy improvement of 29.7% on camera-object relation recognition tasks. Our code, dataset, and benchmark will contribute to broad MLLM applications.",
+    "doi": "https://arxiv.org/abs/2611.24795",
+    "pdf": "papers/he2027-mva-ultimate3d.pdf",
+    "bibtex": "@article{he2027ultimate3d,\n  title = {Ultimate3D: Teaching Multimodal LLMs 3D Camera-Object Relations by Large-Scale Visual Instruction Data},\n  author = {Liu He and Yizhi Song and Ruiqi Xu and Baris Sarper Tezcan and Xiao Zeng and Albert Y. C. Chen and Lu Xia and Shashwat Verma and Sankalp Dayal and Min Sun and Cheng-Hao Kuo and Daniel Aliaga},\n  journal = {Machine Vision and Applications},\n  year = {2027},\n  note = {To appear},\n  eprint = {2611.24795},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.CV},\n  url = {https://arxiv.org/abs/2611.24795}\n}",
+    "thumbnail": "images/publications/he2027-mva-ultimate3d.jpg",
+    "video": "",
+    "code": "",
+    "tags": [
+      "generative-procedural-modeling",
+      "imaging-3d-reconstruction"
+    ]
+  },
+  {
     "slug": "tezcan2026-conflated-inverse-modeling",
     "title": "Conflated Inverse Modeling to Generate Diverse and Temperature-Change Inducing Urban Vegetation Patterns",
     "authors": "Tezcan, B. S., Viswanath, H., Saher, R., & Aliaga, D.",
@@ -492,8 +511,8 @@
     "abstract": "",
     "doi": "http://doi.org/10.1145/3423422",
     "pdf": "papers/Zhang-ACM_Trans_Spatial_Algorithms_Syst-2020-Automatic_Deep_Inference_of_Procedural_Cities_from_Global-Scale_.pdf",
-    "bibtex": "@article{Zhang20TSAS,\n  title = {Automatic Deep Inference of Procedural Cities from Global-Scale Spatial Data},\n  author = {Zhang, Xiaowei and Shehata, Aly and Benes, Bedrich and Aliaga, Daniel},\n  year = {2021},\n  month = jun,\n  journal = {ACM Trans. Spatial Algorithms Syst.},\n  publisher = {Association for Computing Machinery},\n  address = {New York, NY, USA},\n  volume = {7},\n  number = {2},\n  doi = {10.1145/3423422},\n  issn = {2374-0353},\n  url = {https://doi.org/10.1145/3423422},\n  issue_date = {June 2021},\n  articleno = {6},\n  numpages = {28},\n  pdf = {Zhang-ACM_Trans_Spatial_Algorithms_Syst-2020-Automatic_Deep_Inference_of_Procedural_Cities_from_Global-Scale_.pdf},\n  image = {Zhang-2020-Automatic_Deep_Inference_of_Procedural_Cities_from_Global-Scale_-thumbnail.png}\n}",
-    "thumbnail": "images/publications/Zhang-2020-Automatic_Deep_Inference_of_Procedural_Cities_from_Global-Scale_-thumbnail.png",
+    "bibtex": "@article{Zhang20TSAS,\n  title = {Automatic Deep Inference of Procedural Cities from Global-Scale Spatial Data},\n  author = {Zhang, Xiaowei and Shehata, Aly and Benes, Bedrich and Aliaga, Daniel},\n  year = {2021},\n  month = jun,\n  journal = {ACM Trans. Spatial Algorithms Syst.},\n  publisher = {Association for Computing Machinery},\n  address = {New York, NY, USA},\n  volume = {7},\n  number = {2},\n  doi = {10.1145/3423422},\n  issn = {2374-0353},\n  url = {https://doi.org/10.1145/3423422},\n  issue_date = {June 2021},\n  articleno = {6},\n  numpages = {28},\n  pdf = {Zhang-ACM_Trans_Spatial_Algorithms_Syst-2020-Automatic_Deep_Inference_of_Procedural_Cities_from_Global-Scale_.pdf},\n  image = {Zhang-2020-Automatic_Deep_Inference_of_Procedural_Cities_from_Global-Scale_-thumbnail.jpg}\n}",
+    "thumbnail": "images/publications/Zhang-2020-Automatic_Deep_Inference_of_Procedural_Cities_from_Global-Scale_-thumbnail.jpg",
     "video": "",
     "code": "",
     "tags": [
@@ -548,8 +567,8 @@
     "abstract": "",
     "doi": "http://doi.org/10.1016/j.cag.2020.02.003",
     "pdf": "papers/Tharindu-Computers__Graphics-2020-An_output-driven_approach_to_design_a_swarming_model_for_archite.pdf",
-    "bibtex": "@article{Mathew20CaG,\n  title = {An output-driven approach to design a swarming model for architectural indoor environments},\n  author = {Mathew, Tharindu and Benes, Bedrich and Aliaga, Daniel G.},\n  year = {2020},\n  journal = {Computers &amp; Graphics},\n  volume = {87},\n  pages = {103--110},\n  doi = {10.1016/j.cag.2020.02.003},\n  image = {Tharindu-2020-An_output-driven_approach_to_design_a_swarming_model_for_archite-thumbnail.png},\n  pdf = {Tharindu-Computers__Graphics-2020-An_output-driven_approach_to_design_a_swarming_model_for_archite.pdf}\n}",
-    "thumbnail": "images/publications/Tharindu-2020-An_output-driven_approach_to_design_a_swarming_model_for_archite-thumbnail.png",
+    "bibtex": "@article{Mathew20CaG,\n  title = {An output-driven approach to design a swarming model for architectural indoor environments},\n  author = {Mathew, Tharindu and Benes, Bedrich and Aliaga, Daniel G.},\n  year = {2020},\n  journal = {Computers &amp; Graphics},\n  volume = {87},\n  pages = {103--110},\n  doi = {10.1016/j.cag.2020.02.003},\n  image = {Tharindu-2020-An_output-driven_approach_to_design_a_swarming_model_for_archite-thumbnail.jpg},\n  pdf = {Tharindu-Computers__Graphics-2020-An_output-driven_approach_to_design_a_swarming_model_for_archite.pdf}\n}",
+    "thumbnail": "images/publications/Tharindu-2020-An_output-driven_approach_to_design_a_swarming_model_for_archite-thumbnail.jpg",
     "video": "",
     "code": "",
     "tags": [
@@ -584,8 +603,8 @@
     "abstract": "",
     "doi": "http://doi.org/10.1145/3384382.3384528",
     "pdf": "papers/Mathew-2020-Interactive_Inverse_Spatio-Temporal_Crowd_Motion_Design.pdf",
-    "bibtex": "@inbook{Mathew20I3D,\n  title = {Interactive Inverse Spatio-Temporal Crowd Motion Design},\n  author = {Mathew, Tharindu and Benes, Bedrich and Aliaga, Daniel},\n  year = {2020},\n  booktitle = {Symposium on Interactive 3D Graphics and Games},\n  publisher = {Association for Computing Machinery},\n  address = {New York, NY, USA},\n  doi = {10.1145/3384382.3384528},\n  isbn = {9781450375894},\n  url = {https://doi.org/10.1145/3384382.3384528},\n  articleno = {7},\n  numpages = {9},\n  image = {Mathew-2020-Interactive_Inverse_Spatio-Temporal_Crowd_Motion_Design-thumbnail.png},\n  pdf = {Mathew-2020-Interactive_Inverse_Spatio-Temporal_Crowd_Motion_Design.pdf}\n}",
-    "thumbnail": "images/publications/Mathew-2020-Interactive_Inverse_Spatio-Temporal_Crowd_Motion_Design-thumbnail.png",
+    "bibtex": "@inbook{Mathew20I3D,\n  title = {Interactive Inverse Spatio-Temporal Crowd Motion Design},\n  author = {Mathew, Tharindu and Benes, Bedrich and Aliaga, Daniel},\n  year = {2020},\n  booktitle = {Symposium on Interactive 3D Graphics and Games},\n  publisher = {Association for Computing Machinery},\n  address = {New York, NY, USA},\n  doi = {10.1145/3384382.3384528},\n  isbn = {9781450375894},\n  url = {https://doi.org/10.1145/3384382.3384528},\n  articleno = {7},\n  numpages = {9},\n  image = {Mathew-2020-Interactive_Inverse_Spatio-Temporal_Crowd_Motion_Design-thumbnail.jpg},\n  pdf = {Mathew-2020-Interactive_Inverse_Spatio-Temporal_Crowd_Motion_Design.pdf}\n}",
+    "thumbnail": "images/publications/Mathew-2020-Interactive_Inverse_Spatio-Temporal_Crowd_Motion_Design-thumbnail.jpg",
     "video": "",
     "code": "",
     "tags": [
@@ -899,8 +918,8 @@
     "abstract": "",
     "doi": "http://doi.org/10.1109/SIU.2017.7960418",
     "pdf": "papers/Demir-2017-Proceduralization_of_urban_models.pdf",
-    "bibtex": "@inproceedings{demir2017proceduralization,\n  title = {Proceduralization of urban models},\n  author = {Demir, Ilke and Aliaga, Daniel G and Benes, Bedrich},\n  year = {2017},\n  month = may,\n  booktitle = {2017 25th Signal Processing and Communications Applications Conference (SIU)},\n  pages = {1--4},\n  doi = {10.1109/SIU.2017.7960418},\n  issn = {null},\n  image = {Demir-2017-Proceduralization_of_urban_models-thumbnail.png},\n  pdf = {Demir-2017-Proceduralization_of_urban_models.pdf}\n}",
-    "thumbnail": "images/publications/Demir-2017-Proceduralization_of_urban_models-thumbnail.png",
+    "bibtex": "@inproceedings{demir2017proceduralization,\n  title = {Proceduralization of urban models},\n  author = {Demir, Ilke and Aliaga, Daniel G and Benes, Bedrich},\n  year = {2017},\n  month = may,\n  booktitle = {2017 25th Signal Processing and Communications Applications Conference (SIU)},\n  pages = {1--4},\n  doi = {10.1109/SIU.2017.7960418},\n  issn = {null},\n  image = {Demir-2017-Proceduralization_of_urban_models-thumbnail.jpg},\n  pdf = {Demir-2017-Proceduralization_of_urban_models.pdf}\n}",
+    "thumbnail": "images/publications/Demir-2017-Proceduralization_of_urban_models-thumbnail.jpg",
     "video": "",
     "code": "",
     "tags": [
@@ -972,8 +991,8 @@
     "abstract": "",
     "doi": "http://doi.org/10.1145/2897826.2927323",
     "pdf": "papers/Aliaga-2016-Inverse_Procedural_Modeling_of_3D_Models_for_Virtual_Worlds.pdf",
-    "bibtex": "@inproceedings{Aliaga16SiggCourse,\n  title = {Inverse Procedural Modeling of 3D Models for Virtual Worlds},\n  author = {Aliaga, Daniel G. and Demir, \\.{I}lke and Benes, Bedrich and Wand, Michael},\n  year = {2016},\n  booktitle = {ACM SIGGRAPH 2016 Courses},\n  location = {Anaheim, California},\n  publisher = {ACM},\n  address = {New York, NY, USA},\n  series = {SIGGRAPH '16},\n  pages = {16:1--16:316},\n  doi = {10.1145/2897826.2927323},\n  isbn = {978-1-4503-4289-6},\n  url = {http://doi.acm.org/10.1145/2897826.2927323},\n  articleno = {16},\n  numpages = {316},\n  acmid = {2927323},\n  image = {Aliaga-2016-Inverse_Procedural_Modeling_of_3D_Models_for_Virtual_Worlds-thumbnail.png},\n  pdf = {Aliaga-2016-Inverse_Procedural_Modeling_of_3D_Models_for_Virtual_Worlds.pdf}\n}",
-    "thumbnail": "images/publications/Aliaga-2016-Inverse_Procedural_Modeling_of_3D_Models_for_Virtual_Worlds-thumbnail.png",
+    "bibtex": "@inproceedings{Aliaga16SiggCourse,\n  title = {Inverse Procedural Modeling of 3D Models for Virtual Worlds},\n  author = {Aliaga, Daniel G. and Demir, \\.{I}lke and Benes, Bedrich and Wand, Michael},\n  year = {2016},\n  booktitle = {ACM SIGGRAPH 2016 Courses},\n  location = {Anaheim, California},\n  publisher = {ACM},\n  address = {New York, NY, USA},\n  series = {SIGGRAPH '16},\n  pages = {16:1--16:316},\n  doi = {10.1145/2897826.2927323},\n  isbn = {978-1-4503-4289-6},\n  url = {http://doi.acm.org/10.1145/2897826.2927323},\n  articleno = {16},\n  numpages = {316},\n  acmid = {2927323},\n  image = {Aliaga-2016-Inverse_Procedural_Modeling_of_3D_Models_for_Virtual_Worlds-thumbnail.jpg},\n  pdf = {Aliaga-2016-Inverse_Procedural_Modeling_of_3D_Models_for_Virtual_Worlds.pdf}\n}",
+    "thumbnail": "images/publications/Aliaga-2016-Inverse_Procedural_Modeling_of_3D_Models_for_Virtual_Worlds-thumbnail.jpg",
     "video": "",
     "code": "",
     "tags": [
@@ -1008,8 +1027,8 @@
     "abstract": "",
     "doi": "http://doi.org/10.1109/3DV.2016.28",
     "pdf": "papers/Demir-2016-Proceduralization_for_editing_3d_architectural_models.pdf",
-    "bibtex": "@inproceedings{demir2016proceduralization,\n  title = {Proceduralization for editing 3d architectural models},\n  author = {Demir, Ilke and Aliaga, Daniel G and Benes, Bedrich},\n  year = {2016},\n  month = oct,\n  booktitle = {2016 Fourth International Conference on 3D Vision (3DV)},\n  pages = {194--202},\n  doi = {10.1109/3DV.2016.28},\n  issn = {null},\n  image = {Demir-2016-Proceduralization_for_editing_3d_architectural_models-thumbnail.png},\n  pdf = {Demir-2016-Proceduralization_for_editing_3d_architectural_models.pdf}\n}",
-    "thumbnail": "images/publications/Demir-2016-Proceduralization_for_editing_3d_architectural_models-thumbnail.png",
+    "bibtex": "@inproceedings{demir2016proceduralization,\n  title = {Proceduralization for editing 3d architectural models},\n  author = {Demir, Ilke and Aliaga, Daniel G and Benes, Bedrich},\n  year = {2016},\n  month = oct,\n  booktitle = {2016 Fourth International Conference on 3D Vision (3DV)},\n  pages = {194--202},\n  doi = {10.1109/3DV.2016.28},\n  issn = {null},\n  image = {Demir-2016-Proceduralization_for_editing_3d_architectural_models-thumbnail.jpg},\n  pdf = {Demir-2016-Proceduralization_for_editing_3d_architectural_models.pdf}\n}",
+    "thumbnail": "images/publications/Demir-2016-Proceduralization_for_editing_3d_architectural_models-thumbnail.jpg",
     "video": "",
     "code": "",
     "tags": [
@@ -1171,8 +1190,8 @@
     "abstract": "",
     "doi": "http://doi.org/https://doi.org/10.1016/j.cag.2013.02.001",
     "pdf": "papers/Bedrich-Computers__Graphics-2013-Foreword_to_special_section_on_advances_in_procedural_modeling.pdf",
-    "bibtex": "@article{Benes13CaG,\n  title = {Foreword to special section on advances in procedural modeling},\n  author = {Benes, Bedrich and Aliaga, Daniel},\n  year = {2013},\n  journal = {Computers &amp; Graphics},\n  volume = {37},\n  number = {4},\n  pages = {A3},\n  doi = {https://doi.org/10.1016/j.cag.2013.02.001},\n  issn = {0097-8493},\n  url = {http://www.sciencedirect.com/science/article/pii/S0097849313000162},\n  image = {Bedrich-2013-Foreword_to_special_section_on_advances_in_procedural_modeling-thumbnail.gif},\n  pdf = {Bedrich-Computers__Graphics-2013-Foreword_to_special_section_on_advances_in_procedural_modeling.pdf}\n}",
-    "thumbnail": "images/publications/Bedrich-2013-Foreword_to_special_section_on_advances_in_procedural_modeling-thumbnail.gif",
+    "bibtex": "@article{Benes13CaG,\n  title = {Foreword to special section on advances in procedural modeling},\n  author = {Benes, Bedrich and Aliaga, Daniel},\n  year = {2013},\n  journal = {Computers &amp; Graphics},\n  volume = {37},\n  number = {4},\n  pages = {A3},\n  doi = {https://doi.org/10.1016/j.cag.2013.02.001},\n  issn = {0097-8493},\n  url = {http://www.sciencedirect.com/science/article/pii/S0097849313000162},\n  image = {Bedrich-2013-Foreword_to_special_section_on_advances_in_procedural_modeling-thumbnail.jpg},\n  pdf = {Bedrich-Computers__Graphics-2013-Foreword_to_special_section_on_advances_in_procedural_modeling.pdf}\n}",
+    "thumbnail": "images/publications/Bedrich-2013-Foreword_to_special_section_on_advances_in_procedural_modeling-thumbnail.jpg",
     "video": "",
     "code": "",
     "tags": [
